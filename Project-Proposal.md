@@ -41,7 +41,7 @@ This dataset estimates the educational attainment of people by 5-year-age groups
 **Description**:  
 This dataset contains data about the rate of primary school-aged children who aren't attending primary or secondary school for 269 countries from the years 1970 to 2018. This data is from official responses to UNESCO Institute for Statistics' annual education survey.
 
-## 4.0 Information Visualization
+## 4.0 Information Visualizations
 [[https://github.com/kaylamchea/info201-project/blob/master/images/visualization-1.PNG]]
 _Figure 1_. This interactive graphic shows the percentage of children who have completed primary school across the entire world. The percentages are presented by dots and the bigger the dot the higher the percentage. If you scroll over a dot you can see the exact percentage. In our project, we may do something similar but also allow users to also see more information about those who have completed primary school, such as gender and socio-economic class.  
 
