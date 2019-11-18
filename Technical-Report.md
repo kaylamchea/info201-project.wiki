@@ -1,6 +1,6 @@
-# Education Across the World 
+# Education Around the World 
 
-**Project**: Demonstrating education inequality among youth across countries  
+**Project**: Demonstrating education inequality among youth across countries.
 **Team Members**: Kayla Chea, Kevin Chou, Yanpei Xu, Sinan Zhao  
 
 Info-201: Technical Foundations of Informatics  
