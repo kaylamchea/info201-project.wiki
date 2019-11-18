@@ -1,7 +1,12 @@
 # Education Around the World 
 
 **Project**: Demonstrating education inequality among youth across countries.
-**Team Members**: Kayla Chea, Kevin Chou, Yanpei Xu, Sinan Zhao  
+
+**Team Members**: 
+* Kayla Chea
+* Kevin Chou
+* Yanpei Xu
+* Sinan Zhao  
 
 Info-201: Technical Foundations of Informatics  
 The Information School  
@@ -9,63 +14,86 @@ University of Washington
 Autumn 2019  
 
 ## 1.0 Introduction
-**1.1 Problem Situation.**  
-The main stakeholders of our problem are the youth not receiving a basic education. The setting of our problem is across the world but is more prominent in lower-income countries. The values tensions in play are countries educating more children vs. countries spending education money on other necessities and children learning vs children supporting their family financially. Some governments may not have policies for free education because they don't have enough money to support it. It could be considered unethical to not provide basic education for all youth though. 
+**1.1 Problem Situation.**
+Education inequality occurs across countries, particularly developed countries vs. developing countries, and between groups within countries (socioeconomic, gender, etc). The direct stakeholders of our problem are the youth not receiving a basic education and the teachers who may not have the proper resources to teach students. Some indirect stakeholders are the citizens and the countries as a whole. Countries that lack educated youth may suffer in terms of social and economic development. 
+
+The value tension in play for societies is educating more children supports inclusive education but reduces funding for other non-education departments. The value tension in play for individual families is a child receiving an education supports inclusive education but reduces the financial support for the child's family as the child can no longer help with work. One political element that bears on this problem is that some governments may not have policies for free education because they don't have enough money to support it. It could be considered unethical to not provide basic education for all youth though. 
+
+In terms of work done in this area, the World Inequality Database on Education has collected a lot of data on education across the world. UNICEF has also done a lot to provide learning opportunities to children globally. We are building on this work by bringing awareness to this education inequality through our visualizations. We are motivated to work on this because we believe we believe it is an important problem more people should be aware of. 
 
 **1.2 What is the problem?**  
-The problem is the vast difference in educational opportunities for youth across countries. Depending on their location, which people may not have control over, some youth are receiving a complete education for free while others aren't able to attend primary school. Primary school and secondary school are vital to the emotional, social, and intellectual development of children. They prepare youth for the rest of the world but many aren't attending them.
+The problem is the vast difference in educational opportunities for youth across countries. The education a child receives is greatly influenced by factors they have little control over such as their location, gender, or wealth. Some youth are receiving 12 years of education for free while others aren't even able to attend primary school. This is an issue because primary school and secondary school prepare youth for the rest of the world and are vital to their development but many aren't attending them.
 
 **1.3 What does it matter?**  
 This problem matters because a basic education could be considered a human right of every child. This problem also matters because it not only impacts the future of the youth but also the country as a whole. A good education is vital to succeeding in this world so the economies of countries with few educated youths may suffer. This creates a negative feedback loop where countries with many educated youths grow richer and can provide a better education while countries with few educated youths grow poorer and have less funding for education. 
 
 **1.4 How will it be addressed?**  
-We plan to address this problem by creating visualizations that demonstrate the drastic difference in the number of children receiving an education across various countries, particularly between poorer and richer countries. We also plan to demonstrate how the number of out-of-school children correlates to several topics, such as socioeconomic status, literacy rate, or the percentage of gross domestic product (GDP) spent on education. 
+We plan to address this problem by creating visualizations that demonstrate the drastic difference in the number of children receiving an education across various countries. We plan to organize the data by country and visualize the data on a map of the world. In general, the audience of our work are normal citizens. We want society as a whole to gain more awareness of this ongoing problem, which hopefully sparks more demands for change. 
 
 ## 2.0 Research Questions
-**Research Question #1**: How does the out-of-school rate for children and youth compare across countries?  
+**LATER**
 
-**Research Question #2**: How does a country's out-of-school rate compare to its literacy rate?
+## 3.0 Data Set
+### "Educational Attainment for Population Aged 15 and Over - Total Population"
+This data set was created by Robert J. Barro, Professor of Economics at Harvard, and Jong-Wha Lee, Professor of Economics at Korea University. This data set provides educational attainment estimates for 146 countries from 1950 to 2010 in 5 year increments. It was created so that others can use the data to measure the impact of educational attainment on social and economic outcomes. This data set was accessed from the Barro-Lee website.
 
-## 3.0 Possible Datasets
-### Data Set #1  
-**Name**: ["Education Attainment by 5-year Age Group"](http://www.barrolee.com/) - Barro-Lee Educational Attainment Dataset  
-**Number of Observations**: 28,471  
-**Number of Attributes**: 20  
-**Description**:  
-This dataset estimates the educational attainment of people by 5-year-age groups from 146 countries in 5-year intervals from 1950 to 2010. These estimates were calculated from 621 census/survey observations by UNESCO, Eurostat, and other sources. This dataset also provides information on the level of schooling and average years of schooling. 
+Each country during a specific year represents an observation. Each observation has the country name, the year, the region code, the population size, the percentage who attained no schooling, who attained primary schooling, who attained secondary schooling, and who attained tertiary schooling, the percentage who completed primary school, who completed secondary school, and who completed tertiary school, and the average years of primary school attained, of secondary school attained, of tertiary school attained, and of all schooling attained. 
 
-### Data Set #2
-**Name**: ["Children out of school (% of primary school age)"](https://data.worldbank.org/indicator/SE.PRM.UNER.ZS) - World Bank Open Data  
-**Number of Observations**: 269  
-**Number of Attributes**: 64  
-**Description**:  
-This dataset contains data about the rate of primary school-aged children who aren't attending primary or secondary school for 269 countries from the years 1970 to 2018. This data is from official responses to UNESCO Institute for Statistics' annual education survey.
+This data set contains 1898 observations. This data is a sub-set of a data set which has the data separated into 5-year age groups (from 15 to 75 and above). It was created by averaging the data of the 5-year age groups. 
+
+One strength of the data set is that it covers data over a wide range of countries and years. It serves as documentation for educational attainment in the past and present as the data set is ongoing. This data may by useful for future generations if they want to show the prominence of education inequality or show how education has changed. One weakness of this data set is that the numbers are estimates. The estimates were constructed from census/survey observations so they may be slightly inaccurate. Another weakness of this data set is that it could be use non-intended ways. People who utilize the data may choose to leave out certain observations to support their agenda (e.g. using data from 1950 to exaggerate education inequality). 
+
+In terms of data wrangling, we didn't have to reshape or clean our data. We worked with the data set in its original form. There are also no missing values from the data set as the numbers are estimates.  
 
 ## 4.0 Information Visualizations
-[[https://github.com/kaylamchea/info201-project/blob/master/images/visualization-1.PNG]]
-_Figure 1_. This interactive graphic shows the percentage of children who have completed primary school across the entire world. The percentages are presented by dots and the bigger the dot the higher the percentage. If you scroll over a dot you can see the exact percentage. In our project, we may do something similar but also allow users to also see more information about those who have completed primary school, such as gender and socio-economic class.  
+**LATER**
 
-[[https://github.com/kaylamchea/info201-project/blob/master/images/visualization-2.png]]
-_Figure 2_. This interactive graphic shows the number of out-of-school children of primary school age by world region. It allows users to hover over a year to see the exact numbers or to hover over a region to see only that region. We would like to implement something similar.  
+## 5.0 Shiny Application
+**LATER**
 
-## 5.0 Team Coordination
-a. We will be meeting weekly on Friday from 2:00PM to 4:00PM.  
+## 6.0 Conclusion
+Some strengths of our project are...
+* We use simple visualizations to shed light on this ongoing issue
 
-b. Individual Goals and Roles:  
-* Kayla Chea - wants to learn more about the impact of education inequality on countries and their youth. 
-* Kevin Chou - wants to learn more about R and Data Visualization.
-* Yanpei Xu - wants to learn R coding and discover more about education inequality.
-* Sinan Zhao - wants to learn more about analyzing data.  
-* Roles - all of our roles are data visualization because each of us are going to analyze a topic related to education inequality across countries and create a visualization for it. 
+Some weaknesses of our project are...
+* We are working with estimates and our age group is from 15 and above so our data may be skewed
+* We are showing that education inequality exists but that doesn't demonstrate how a lack of education impacts a country 
 
+Future Work..
 
-c. We will communicate weekly through text.  
+## References
+Barro, Robert and Jong-Wha Lee, 2013, "A New Data Set of Educational Attainment in the World, 1950-2010." Journal of Development Economics, vol 104, pp.184-198.
 
-d. We will give each other feedback on working together by being honest and communicating our thoughts and feelings. We will addresss communication challenges or work breakdowns by sitting down and talking through the problem. 
+## Appendix 1: Data Dictionary
+| Variable Name | Description | Data Type | Measurement Type |
+| - | - | - | - |
+| BLcode | Barro-Lee Country Code | Numeric | Ratio |
+| country | Country Name | Character | Nominal |
+| year | Year | Numeric | Interval |
+| sex | Sex | Character | Nominal |
+| agefrom | Starting Age | Numeric | Ratio |
+| ageto   | Finishing Age | Numeric | Ratio |
+| lu | Percentage of No Schooling Attained in Population | Numeric | Ratio |
+| lp | Percentage of Primary Schooling Attained in Population | Numeric | Ratio |
+| lpc | Percentage of Complete Primary Schooling Attained in Population | Numeric | Ratio |
+| ls | Percentage of Secondary Schooling Attained in Population | Numeric | Ratio |
+| lsc | Percentage of Complete Secondary Schooling Attained in Population | Numeric | Ratio |       
+| lh | Percentage of Tertiary Schooling Attained in Population | Numeric | Ratio |
+| lhc | Percentage of Complete Tertiary Schooling Attained in Population | Numeric | Ratio |
+| yr_sch | Average Years of Schooling Attained | Numeric | Ratio |
+| yr_sch_pr | Average Years of Primary Schooling Attained | Numeric | Ratio |
+| yr_sch_se | Average Years of Secondary Schooling Attained | Numeric | Ratio |
+| yr_sch_ter | Average Years of Tertiary Schooling Attained | Numeric | Ratio |
+| pop | Population | Numeric | Ratio |
+| WBcode | World Bank Country Code | Character | Nominal |
+| region_code | Region Code | Character | Nominal |
 
-## 6.0 Questions for Teaching Team
-N/A
+## Appendix 2: Reflections
+* Kayla Chea: This project has taught me a lot about the severity of education inequality across the world. There were a lot more children not receiving an education that I thought... 
+* Kevin Chou:
+* Yanpei Xu:
+* Sinan Zhao:  
 
-## 7.0 References
-[1] World Inequality Database on Education. (n.d.). Retrieved from https://www.education-inequalities.org/  
-[2] Roser, M., & Ortiz-Ospina, E. (2013, July 17). Primary and Secondary Education. Retrieved from https://ourworldindata.org/primary-and-secondary-education
+## Appendix 3: Use of Envisioning Cards
+We used the envisioning cards to address the value tensions of our problem and strengths and weaknesses of our data set. 
+
