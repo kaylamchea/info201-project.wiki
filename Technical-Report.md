@@ -35,11 +35,11 @@ We plan to address this problem by creating visualizations that demonstrate the 
 
 ## 3.0 Data Set
 ### "Educational Attainment for Population Aged 15 and Over - Total Population"
-This data set was created by Robert J. Barro, Professor of Economics at Harvard, and Jong-Wha Lee, Professor of Economics at Korea University. This data set provides educational attainment estimates for 146 countries from 1950 to 2010 in 5 year increments. It was created so that others can use the data to measure the impact of educational attainment on social and economic outcomes. This data set was accessed from the Barro-Lee website.
+This data set was created by Robert J. Barro, Professor of Economics at Harvard, and Jong-Wha Lee, Professor of Economics at Korea University. This data set provides educational attainment estimates for the total population of 146 countries from 1950 to 2010 in 5-year increments. It was created so that others can use the data to measure the impact of educational attainment on social and economic outcomes. This data set was accessed from the Barro-Lee website.
 
-Each country during a specific year represents an observation. Each observation has the country name, the year, the region code, the population size, the percentage who attained no schooling, who attained primary schooling, who attained secondary schooling, and who attained tertiary schooling, the percentage who completed primary school, who completed secondary school, and who completed tertiary school, and the average years of primary school attained, of secondary school attained, of tertiary school attained, and of all schooling attained. 
+An observation is represented by a country and a specific year (e.g. 1950, 1955, 1960, etc.). Each observation has the country's name, population, region code, Barro-Lee country code, and World Bank country code, the percentage of the population who attained primary schooling, secondary schooling, and tertiary schooling, the percentage of the population who completed primary school, secondary school, and tertiary school, and average years of total schooling, primary schooling, secondary schooling, and tertiary schooling (see Appendix 1). Each observation also has the sex, starting age, and ending age being considered. These values are determined by what subset of the data is downloaded. From the website you can download the data as educational attainment by 5-year age group or for population aged 15+ or population aged 25+. For each of those, you can download the data for total, female, or male population.
 
-This data set contains 1898 observations. This data is a sub-set of a data set which has the data separated into 5-year age groups (from 15 to 75 and above). It was created by averaging the data of the 5-year age groups. 
+Our data set contains 1898 observations. As described above, our data set is a sub-set of the educational attainment by 5-year age group (from 15 to 75 and above). It was created by averaging the data of the 5-year age groups.
 
 One strength of the data set is that it covers data over a wide range of countries and years. It serves as documentation for educational attainment in the past and present as the data set is ongoing. This data may by useful for future generations if they want to show the prominence of education inequality or show how education has changed. One weakness of this data set is that the numbers are estimates. The estimates were constructed from census/survey observations so they may be slightly inaccurate. Another weakness of this data set is that it could be use non-intended ways. People who utilize the data may choose to leave out certain observations to support their agenda (e.g. using data from 1950 to exaggerate education inequality). 
 
@@ -95,5 +95,5 @@ Barro, Robert and Jong-Wha Lee, 2013, "A New Data Set of Educational Attainment 
 * Sinan Zhao:  
 
 ## Appendix 3: Use of Envisioning Cards
-We used the envisioning cards to address the value tensions of our problem and strengths and weaknesses of our data set. 
+We used the envisioning cards to address the value tensions of our problem and the strengths and weaknesses of our data set. 
 
