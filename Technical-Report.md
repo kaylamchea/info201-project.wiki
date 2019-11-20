@@ -15,7 +15,7 @@ Autumn 2019
 
 ## 1.0 Introduction
 **1.1 Problem Situation.**  
-Our problem is the high levels of education inequality that occurs across countries, particularly developed countries vs. developing countries, and between groups within countries (socioeconomic, gender, etc). The direct stakeholders of our problem are the youth not receiving a basic education and the teachers who may not have the proper resources to teach students. Some indirect stakeholders are the citizens and the countries as a whole. Countries that lack educated youth may suffer in terms of social and economic development. 
+Our problem is the high levels of education inequality that occur across countries, particularly developed countries vs. developing countries, and between groups within countries (socioeconomic, gender, etc). The direct stakeholders of our problem are the youth not receiving a basic education and the teachers who may not have the proper resources to teach students. Some indirect stakeholders are the citizens and the countries as a whole. Countries that lack educated youth may suffer in terms of social and economic development. 
 
 The value tension in play for societies is educating more children supports inclusive education but reduces funding for other non-education departments. The value tension in play for individual families is a child receiving an education supports inclusive education but reduces the financial support for the child's family as the child can no longer help with work. One political element that bears on this problem is that some governments may not have policies for free education because they don't have enough money to support it. It could be considered unethical to not provide basic education for all youth though. 
 
