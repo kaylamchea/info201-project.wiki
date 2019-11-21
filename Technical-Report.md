@@ -24,7 +24,7 @@ In terms of work done in this area, the World Inequality Database on Education h
 **1.2 What is the problem?**  
 The problem is the vast difference in educational opportunities for youth across countries. The education a child receives is greatly influenced by factors they have little control over such as their location, gender, or wealth. Some youth are receiving 12 years of education for free while others aren't even able to attend primary school. This is an issue because primary school and secondary school prepare youth for the rest of the world and are vital to their development but many aren't attending them.
 
-**1.3 What does it matter?**  
+**1.3 Why does it matter?**  
 This problem matters because a basic education could be considered a human right of every child. This problem also matters because it not only impacts the future of the youth but also the country as a whole. A good education is vital to succeeding in this world so the economies of countries with few educated youths may suffer. This creates a negative feedback loop where countries with many educated youths grow richer and can provide a better education while countries with few educated youths grow poorer and have less funding for education. 
 
 **1.4 How will it be addressed?**  
@@ -37,7 +37,7 @@ We plan to address this problem by creating visualizations that demonstrate the 
 
 ## 3.0 Data Set
 ### "Educational Attainment for Population Aged 15 and Over - Total Population"
-This data set was created by Robert J. Barro, Professor of Economics at Harvard, and Jong-Wha Lee, Professor of Economics at Korea University. This data set provides educational attainment estimates for the total population of 146 countries from 1950 to 2010 in 5-year increments. It was created so that others can use the data to measure the impact of educational attainment on social and economic outcomes. This data set was accessed from the Barro-Lee website.
+This [data set](http://www.barrolee.com/) was created by Robert J. Barro, Professor of Economics at Harvard, and Jong-Wha Lee, Professor of Economics at Korea University. It provides educational attainment estimates for the total population of 146 countries from 1950 to 2010 in 5-year increments. It was created so that others can use the data to measure the impact of educational attainment on social and economic outcomes. This data set was accessed from the Barro-Lee website.
 
 An observation is represented by a country and a specific year (e.g. 1950, 1955, 1960, etc.). Each observation has the country's name, population, region code, Barro-Lee country code, and World Bank country code, the percentage of the population who attained primary schooling, secondary schooling, and tertiary schooling, the percentage of the population who completed primary school, secondary school, and tertiary school, and average years of total schooling, primary schooling, secondary schooling, and tertiary schooling (see Appendix 1). Each observation also has the sex, starting age, and ending age being considered. These values are determined by what subset of the data is downloaded. From the website you can download the data as educational attainment by 5-year age group or for population aged 15+ or population aged 25+. For each of those, you can download the data for the total population, female population, or male population.
 
