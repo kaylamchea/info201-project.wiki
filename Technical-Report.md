@@ -48,10 +48,16 @@ One strength of the data set is that it covers data over a wide range of countri
 In terms of data wrangling, we didn't have to reshape or clean our data. We worked with the data set in its original form. There are also no missing values from the data set as the numbers are estimates.  
 
 ## 4.0 Information Visualizations
-**LATER**
+To answer our first research question, we created a bar graph that allows you to compare the percentage of primary school completion across the countries in one region. We also decided to rotate the graph so that the country names would be easier to read. 
+
+To answer our second research question, we created a line graph that allows you to see how the percentage of no schooling attained in each region changed over the years. 
+
+To answer our third research question, we created a choropleth world map that shows each country's average years of schooling using a color scale. This map allows users to easily identify which countries had the most schooling and/or the least schooling overall.
 
 ## 5.0 Shiny Application
-**LATER**
+Our Shiny application has 6 pages, a background page, 3 pages of information visualizations, a conclusion page, a page to discuss the tech we used, and an about us page.
+
+We loaded our data using a .csv file contained in a data directory. The major libraries we used are shiny, dplyr, ggmap, plotly, and ggplot2. All of our code is contained in app.R, our Shiny application. 
 
 ## 6.0 Conclusion
 Some strengths of our project are...
