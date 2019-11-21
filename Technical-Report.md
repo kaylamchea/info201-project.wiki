@@ -69,25 +69,11 @@ Barro, Robert and Jong-Wha Lee, 2013, "A New Data Set of Educational Attainment 
 ## Appendix 1: Data Dictionary
 | Variable Name | Description | Data Type | Measurement Type |
 | - | - | - | - |
-| BLcode | Barro-Lee Country Code | Numeric | Ratio |
 | country | Country Name | Character | Nominal |
 | year | Year | Numeric | Interval |
-| sex | Sex | Character | Nominal |
-| agefrom | Starting Age | Numeric | Ratio |
-| ageto   | Finishing Age | Numeric | Ratio |
 | lu | Percentage of No Schooling Attained in Population | Numeric | Ratio |
-| lp | Percentage of Primary Schooling Attained in Population | Numeric | Ratio |
 | lpc | Percentage of Complete Primary Schooling Attained in Population | Numeric | Ratio |
-| ls | Percentage of Secondary Schooling Attained in Population | Numeric | Ratio |
-| lsc | Percentage of Complete Secondary Schooling Attained in Population | Numeric | Ratio |       
-| lh | Percentage of Tertiary Schooling Attained in Population | Numeric | Ratio |
-| lhc | Percentage of Complete Tertiary Schooling Attained in Population | Numeric | Ratio |
 | yr_sch | Average Years of Schooling Attained | Numeric | Ratio |
-| yr_sch_pr | Average Years of Primary Schooling Attained | Numeric | Ratio |
-| yr_sch_se | Average Years of Secondary Schooling Attained | Numeric | Ratio |
-| yr_sch_ter | Average Years of Tertiary Schooling Attained | Numeric | Ratio |
-| pop | Population | Numeric | Ratio |
-| WBcode | World Bank Country Code | Character | Nominal |
 | region_code | Region Code | Character | Nominal |
 
 ## Appendix 2: Reflections
