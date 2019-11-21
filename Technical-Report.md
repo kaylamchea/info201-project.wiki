@@ -31,7 +31,9 @@ This problem matters because a basic education could be considered a human right
 We plan to address this problem by creating visualizations that demonstrate the drastic difference in the number of children receiving an education across various countries. We plan to organize the data by country and visualize the data on a map of the world. In general, the audience of our work are normal citizens. We want society as a whole to gain more awareness of this ongoing problem, which hopefully sparks more demands for change. 
 
 ## 2.0 Research Questions
-**LATER**
+* How does the percent of primary school completion differ across the countries in a region?
+* How has the percent of no schooling attained in the population changed over the years for each region?
+* How does average years of schooling differ across countries?
 
 ## 3.0 Data Set
 ### "Educational Attainment for Population Aged 15 and Over - Total Population"
@@ -89,10 +91,10 @@ Barro, Robert and Jong-Wha Lee, 2013, "A New Data Set of Educational Attainment 
 | region_code | Region Code | Character | Nominal |
 
 ## Appendix 2: Reflections
-* Kayla Chea:
-* Kevin Chou:
-* Yanpei Xu:
-* Sinan Zhao:  
+* Kayla Chea: ...
+* Kevin Chou: ...
+* Yanpei Xu: ...
+* Sinan Zhao: ...
 
 ## Appendix 3: Use of Envisioning Cards
 We used the envisioning cards to address the value tensions of our problem and the strengths and weaknesses of our data set. 
