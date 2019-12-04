@@ -1,6 +1,6 @@
 # Education Around the World 
 
-**Project**: Demonstrating education inequality among youth across countries.
+**Project**: Demonstrating education inequality among youth across the world.
 
 **Team Members**: 
 * Kayla Chea
@@ -28,12 +28,12 @@ The problem is the vast difference in educational opportunities for youth across
 This problem matters because a basic education could be considered a human right of every child. This problem also matters because it not only impacts the future of the youth but also the country as a whole. A good education is vital to succeeding in this world so the economies of countries with few educated youths may suffer. This creates a negative feedback loop where countries with many educated youths grow richer and can provide a better education while countries with few educated youths grow poorer and have less funding for education. 
 
 **1.4 How will it be addressed?**  
-We plan to address this problem by creating visualizations that demonstrate the drastic difference in the number of children receiving an education across various countries. We plan to organize the data by country and visualize the data on a map of the world. In general, the audience of our work are normal citizens. We want society as a whole to gain more awareness of this ongoing problem, which hopefully sparks more demands for change. 
+We plan to address this problem by creating visualizations that demonstrate the drastic difference in the number of children receiving an education across various countries. We organized the data by country and by region and visualized the data using a bar graph, line graphs, and a world map. In general, the audience of our work are normal citizens. We want society as a whole to gain more awareness of this ongoing problem, which hopefully sparks more demands for change. 
 
 ## 2.0 Research Questions
-* How does the percent of primary school completion differ across the countries in a region?
+* How does average years of primary schooling attained differ across the countries in a region?
 * How has the percent of no schooling attained in the population changed over the years for each region?
-* How does average years of schooling differ across countries?
+* How does average years of total schooling attained differ across the world?
 
 ## 3.0 Data Set
 ### "Educational Attainment for Population Aged 15 and Over - Total Population"
@@ -48,26 +48,23 @@ One strength of the data set is that it covers data over a wide range of countri
 In terms of data wrangling, we didn't have to reshape or clean our data. We worked with the data set in its original form. There are also no missing values from the data set as the numbers are estimates.  
 
 ## 4.0 Information Visualizations
-To answer our first research question, we created a bar graph that allows you to compare the percentage of primary school completion across the countries in one region. We also decided to rotate the graph so that the country names would be easier to read. 
+To answer our first research question, we created a bar graph that allows you to compare the average years of primary schooling attained across the countries in one region. We also decided to rotate the graph so that the country names would be easier to read. 
 
-To answer our second research question, we created a line graph that allows you to see how the percentage of no schooling attained in each region changed over the years. 
+To answer our second research question, we created a visualization that allows you to select one or more regions and look at and/or compare how the percentage of no schooling attained in each region changed over the years. 
 
-To answer our third research question, we created a choropleth world map that shows each country's average years of schooling using a color scale. This map allows users to easily identify which countries had the most schooling and/or the least schooling overall.
+To answer our third research question, we created a choropleth world map that shows each country's average years of schooling using a color scale. This map allows users to easily identify which countries had more schooling (lighter shades) and which had less schooling (darker shades) overall.
 
 ## 5.0 Shiny Application
 Our Shiny application has 6 pages, a background page, 3 pages of information visualizations, a conclusion page, a page to discuss the tech we used, and an about us page.
 
-We loaded our data using a .csv file contained in a data directory. The major libraries we used are shiny, dplyr, ggmap, plotly, and ggplot2. All of our code is contained in app.R, our Shiny application. 
+We loaded our data using a .csv file contained in a data directory. The major libraries we used are shiny, dplyr, ggmap, ggplot2, gridExtra, and plotly. All of our code is contained in app.R, our Shiny application. 
 
 ## 6.0 Conclusion
-Some strengths of our project are...
-* We use simple visualizations to shed light on this ongoing issue
+One strength of our project is the fact that we are addressing and shedding light on an actual ongoing issue in the world.  Another strength of our project is our visualizations, particularly the second and third one, allow easy comparison of schooling across the world. Users can look at all the data in one place so it's easy to compare the values across countries. 
 
-Some weaknesses of our project are...
-* We are working with estimates and our age group is from 15 and above so our data may be skewed
-* We are showing that education inequality exists but that doesn't demonstrate how a lack of education impacts a country 
+One weakness of our project is our data set. Our data set consists of estimates and our age group is from 15 and above so our data may be slightly inaccurate and/or skewed. Another weakness of our project is the fact that we show education inequality exists but don't show how a lack of education impacts a country.
 
-Future Work...
+In the future, someone could work on figuring out how a lack of education impacts a country or if there are any characteristics of a country that correlate to less schooling.
 
 ## References
 Barro, Robert and Jong-Wha Lee, 2013, "A New Data Set of Educational Attainment in the World, 1950-2010." Journal of Development Economics, vol 104, pp.184-198.
@@ -97,11 +94,11 @@ Barro, Robert and Jong-Wha Lee, 2013, "A New Data Set of Educational Attainment 
 | region_code | Region Code | Character | Nominal |
 
 ## Appendix 2: Reflections
-* Kayla Chea: ...
+* Kayla Chea: This project has taught me a lot about education inequality and how prevalent it still is in the world. This project also taught me a lot about Shiny and creating data visualizations with ggplot and plotly. The entire process of working on this project was fairly frustrating due to my lack of knowledge of Shiny and R and the lack of guidance from the class. I spend the majority of my time Googling how to implement something rather than coding. It was satisfying when I got my data visualizations to work though. Something I would do differently in the future is work on the project consistently because cramming is stressful. I would also comment as I go so that my code is more readable for my teammates and I. This project has reinforced the idea that I prefer being a thinker/innovator over a coder. I liked learning about the problem but not coding the visualizations. 
 * Kevin Chou: ...
 * Yanpei Xu: ...
 * Sinan Zhao: ...
 
 ## Appendix 3: Use of Envisioning Cards
-We used the envisioning cards to address the value tensions of our problem and the strengths and weaknesses of our data set. 
+We used the envisioning cards to figure out our direct and indirect stakeholders, the value tensions of our problem, and the political, social, and ethical elements of our problem. We also used the cards to brainstorm some of the strengths and weaknesses of our data set.
 
