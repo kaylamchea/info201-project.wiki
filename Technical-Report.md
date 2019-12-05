@@ -64,6 +64,8 @@ One strength of our project is the fact that we are addressing and shedding ligh
 
 One weakness of our project is our data set. Our data set consists of estimates and our age group is from 15 and above so our data may be slightly inaccurate and/or skewed. Another weakness of our project is the fact that we show education inequality exists but don't show how a lack of education impacts a country.
 
+The main lesson we learned from this project is how to collaborate with others and organize and format data to draw insights.
+
 In the future, someone could work on figuring out how a lack of education impacts a country or if there are any characteristics of a country that correlate to less schooling.
 
 ## References
